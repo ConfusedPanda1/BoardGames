@@ -23,10 +23,9 @@ void play_infinite_xo() {
 
 int main() {
     while (true) {
-        std::cout << "\n==============================\n"
-            << "   FCAI Board Games Menu\n"
-            << "==============================\n"
-            << "1. Classic X-O (3x3)\n"
+        std::cout
+            << "    Welcome to our BoardGames \n"
+            << "1. Memory X-O (3x3)\n"
             << "2. Infinite X-O (3x3)\n"
             << "0. Exit\n"
             << "Choose a game: ";
