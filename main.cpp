@@ -12,9 +12,9 @@ void play_xo() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-void play_infinite_xo() {
-    auto ui = std::make_shared<infiniteXOConsoleUI>();
-    auto board = std::make_shared<infiniteXOBoard>();
+void play_memory_xo() {
+    auto ui = std::make_shared<MemoryConsoleUI>();
+    auto board = std::make_shared<MemoryBoard>();
     auto players = ui->setup_players();
 
     bgf::GameEngine<char> game(board, players, ui);
