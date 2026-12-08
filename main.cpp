@@ -1,12 +1,11 @@
 #include "BoardGame_Framework.h"
-#include "XO_Game.h"
+#include "Memory_Game.h"
+#include "infinte_XO.h"
 #include <iostream>
 
-#include "infinte_XO.h"
-
-void play_xo() {
-    auto ui = std::make_shared<XOConsoleUI>();
-    auto board = std::make_shared<XOBoard>();
+void play_infinite_xo() {
+    auto ui = std::make_shared<infiniteXOConsoleUI>();
+    auto board = std::make_shared<infiniteXOBoard>();
     auto players = ui->setup_players();
 
     bgf::GameEngine<char> game(board, players, ui);
@@ -17,7 +16,7 @@ void play_memory_xo() {
     auto board = std::make_shared<MemoryBoard>();
     auto players = ui->setup_players();
 
-    bgf::GameEngine<char> game(board, players, ui);
+    bgf::GameEngine<char> game( board , players , ui);
     game.run();
 }
 
@@ -41,12 +40,11 @@ int main() {
 
         switch (choice) {
             case 1:
-                play_xo();
+                play_memory_xo();
                 break;
             case 2:
                 play_infinite_xo();
                 break;
-
         default:
             std::cout << "Invalid choice. Try again.\n";
             break;
