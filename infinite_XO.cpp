@@ -72,6 +72,7 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> infiniteXOConsoleUI::setup_pla
         std::string name = prompt_player_name(label);
         std::cout << "Choose " << label << " type:\n"
             << "1. Human\n"
+
             << "2. Random Computer\n";
         int choice = 1;
         while (!(std::cin >> choice) || choice < 1 || choice > 2) {
