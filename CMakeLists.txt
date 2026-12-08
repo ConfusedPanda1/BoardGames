@@ -5,6 +5,6 @@ set(CMAKE_CXX_STANDARD 17)
 
 add_executable(boardgames
         main.cpp
-        XO_Game.cpp
         infinite_XO.cpp
+        Memory_Game.cpp
 )
