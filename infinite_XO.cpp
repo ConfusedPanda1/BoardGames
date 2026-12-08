@@ -16,7 +16,6 @@ bool infiniteXOBoard::update_board(const bgf::Move<char>& move) {
     if (!in_bounds(x, y) || board[x][y] != BLANK) {
         return false;
     }
-    moveHistory.push({x,y});
     if (moveHistory.size()>6) {
         std::pair<int,int> oldest = moveHistory.front();
         board[oldest.first][oldest.second] = BLANK;
@@ -72,6 +71,7 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> infiniteXOConsoleUI::setup_pla
         std::string name = prompt_player_name(label);
         std::cout << "Choose " << label << " type:\n"
             << "1. Human\n"
+    moveHistory.push({x,y});
             << "2. Random Computer\n";
         int choice = 1;
         while (!(std::cin >> choice) || choice < 1 || choice > 2) {
