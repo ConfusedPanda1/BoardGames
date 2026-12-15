@@ -14,4 +14,6 @@ add_executable(boardgames
         Numerical_Game.cpp
         WordBoard_Game.cpp
         Fourinarow.cpp
+        FourByFour_Game.cpp
+        Pyramid_Game.cpp
 )
