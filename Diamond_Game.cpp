@@ -79,7 +79,7 @@ bool DiamondBoard::is_draw( const bgf::Player<char>& player) const{
 }
 
 DiamondConsoleUI::DiamondConsoleUI()
- :bgf::ConsoleUI<char>(4){
+ :bgf::ConsoleUI<char>(){
  }
  bgf::PlayerType DiamondConsoleUI::prompt_player_type(const std::string& label){
     int choice;
@@ -108,12 +108,12 @@ DiamondConsoleUI::DiamondConsoleUI()
     
     for(int i = 0; i <= last; i++) {
         for(int j = 0; j <= last; j++){
-            if(!DiamondBoard::is_diamond_cell(i,j)) std::cout << "  .   ";
+            if(!DiamondBoard::is_diamond_cell(i,j)) std::cout << "  .  ";
 
-            else if (matrix[i][j] == ' ') std::cout <<"[" << i << "," << j << "] ";
+            else if (matrix[i][j] == ' ') std::cout <<"[" << i << "," << j << "]";
 
             else {
-                std::cout << "[ " << matrix[i][j] << " ] ";
+                std::cout << "[ " << matrix[i][j] << " ]";
             }
         }
         std::cout <<"\n";
