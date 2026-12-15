@@ -7,4 +7,11 @@ add_executable(boardgames
         main.cpp
         infinite_XO.cpp
         Memory_Game.cpp
+        SUS.cpp
+        Diamond_Game.cpp
+        FiveByFive_Game.cpp
+        Misere_Game.cpp
+        Numerical_Game.cpp
+        WordBoard_Game.cpp
+        Fourinarow.cpp
 )
