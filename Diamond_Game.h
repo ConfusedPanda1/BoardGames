@@ -10,13 +10,13 @@
 class DiamondBoard :  public bgf::Board<char>{
     private:
       static constexpr char BLANK =' ';
-      static constexpr int CENTER = 2;
-      static constexpr int RADIUS = 2;
-      static constexpr int TOTAL_CELLS = 13;
+      static constexpr int CENTER = 3;
+      static constexpr int RADIUS = 3;
+      static constexpr int TOTAL_CELLS = 25;
       bool has_line(char symbol , int length , int direction) const;
     
     public:
-      static constexpr int SIZE= 5;
+      static constexpr int SIZE= 7;
       static bool is_diamond_cell(int row , int col);
       
       DiamondBoard();
