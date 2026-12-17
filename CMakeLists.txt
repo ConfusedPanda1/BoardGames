@@ -19,7 +19,7 @@ set(GAME_SOURCES
 )
 
 add_executable(boardgames
-        main.cpp
+        A3_S5-S6_Part2_Esraa_20251004-20251092-20251190-20251326.cpp
         ${GAME_SOURCES}
 )
 
